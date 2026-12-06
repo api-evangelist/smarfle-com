@@ -91,6 +91,12 @@ Event-driven and webhook contracts.
 
 - [Smarfle Com Webhooks](https://apis.io/asyncapis/smarfle-com/smarfle-com-webhooks/)
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [smarfle-com-mcp.yml](https://apis.io/servers/smarfle-com/smarfle-com-mcp-yml/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -117,6 +123,12 @@ The data models the API reads and writes.
 Linked-data contexts for the provider's vocabulary.
 
 - [Smarfle Com Context](https://apis.io/jsonld/smarfle-com/smarfle-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Smarfle Openapi Overlay](https://apis.io/overlays/smarfle-com/smarfle-com-openapi-overlay/)
 
 #### Governance rules (1)
 
