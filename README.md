@@ -66,7 +66,7 @@
 
 Smarfle provides a cloud‑based CRM platform tailored for field service businesses, contractors, and home‑service providers. It combines job scheduling, invoicing, customer communication, and payment processing into a single web and mobile application. Users can manage crews, track jobs, send quotes, collect payments via Stripe links, and automate reminders. The service emphasizes offline access, GPS dispatch, and integration with email, SMS, and voice channels, aiming to streamline operations for trades such as plumbing, HVAC, landscaping, and more.
 
-**Areas:** Company · CRM · Field Service · Invoicing · Scheduling
+**Areas:** Company · CRM · Field Service Management · Invoicing · Scheduling
 
 ## Smarfle on APIs.io
 
@@ -97,16 +97,20 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Smarfle Agentic Access](https://apis.io/agentic-access/smarfle-com/smarfle-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
+- [Account](https://apis.io/schemas/smarfle-com/smarfle-com-account/)
 - [Customer](https://apis.io/schemas/smarfle-com/smarfle-com-customer/)
 - [CustomerCreate](https://apis.io/schemas/smarfle-com/smarfle-com-customer-create/)
 - [CustomerUpdate](https://apis.io/schemas/smarfle-com/smarfle-com-customer-update/)
 - [Invoice](https://apis.io/schemas/smarfle-com/smarfle-com-invoice/)
 - [Job](https://apis.io/schemas/smarfle-com/smarfle-com-job/)
 - [JobRequest](https://apis.io/schemas/smarfle-com/smarfle-com-job-request/)
+- [Service](https://apis.io/schemas/smarfle-com/smarfle-com-service/)
+- [Webhook](https://apis.io/schemas/smarfle-com/smarfle-com-webhook/)
+- [WebhookCreate](https://apis.io/schemas/smarfle-com/smarfle-com-webhook-create/)
 
 #### JSON-LD (1)
 
@@ -149,32 +153,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.8** — strong · rubric 0.28.0 · scored 2026-11-26
+**Kin Score 50.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 65.8 |
-| Contract governance | 79.1 |
+| Discoverability | 69.6 |
+| Contract quality | 70.6 |
+| Contract governance | 22.0 |
 | Operational transparency | 26.2 |
-| Developer ergonomics | 44.5 |
-| Access clarity | 59.1 |
+| Developer ergonomics | 39.9 |
+| Access clarity | 61.7 |
 
-**Agent readiness 50.1** — agent-ready (gated down from agent-native)
+**Agent readiness 41.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
-| Agent Skills | unknown |
+| Event Surface Described | verified |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -186,6 +190,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
